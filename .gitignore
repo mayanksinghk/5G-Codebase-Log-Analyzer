@@ -3,4 +3,5 @@ data/
 hf_cache/
 neo4j_data/
 venv/
+query.py
 __init__.py
