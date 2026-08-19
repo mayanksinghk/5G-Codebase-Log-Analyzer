@@ -1,0 +1,6 @@
+Data/
+data/
+hf_cache/
+neo4j_data/
+venv/
+__init__.py
